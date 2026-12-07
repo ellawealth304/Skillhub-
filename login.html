@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="auth-wrap">
+  <div class="auth-card">
+    <div class="top-strip"></div>
+    <h2>Welcome back</h2>
+    <p>Log in to manage your projects and messages.</p>
+
+    <form data-validate data-success="Logged in successfully" data-redirect="dashboard.html">
+      <div class="field">
+        <label for="loginEmail">Email address</label>
+        <input type="email" id="loginEmail" name="email" required placeholder="you@example.com">
+        <span class="error-text">Enter a valid email address</span>
+      </div>
+      <div class="field field-pass">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" name="password" required placeholder="Enter your password">
+        <button type="button" data-toggle-pass="loginPassword">Show</button>
+        <span class="error-text">Password is required</span>
+      </div>
+      <div class="field-row">
+        <label class="checkbox-row"><input type="checkbox" name="remember"> Remember me</label>
+        <a href="#" class="text-muted">Forgot password?</a>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Login</button>
+    </form>
+
+    <div class="divider">or continue with</div>
+    <button type="button" class="social-btn" onclick="showToast('Redirecting to Google...', 'success')">
+      <span>🔵</span> Continue with Google
+    </button>
+
+    <p class="foot-note">Don't have an account? <a href="signup.html">Sign up</a></p>
+  </div>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

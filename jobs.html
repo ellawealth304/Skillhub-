@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Jobs — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html" class="active">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section style="padding-bottom:0;">
+  <div class="container">
+    <div class="section-heading" style="margin-bottom:26px;">
+      <span class="eyebrow">Marketplace</span>
+      <h2>Find Your Next Job</h2>
+      <p>Browse open projects from clients around the world.</p>
+    </div>
+
+    <div class="filters-bar">
+      <input type="text" id="jobSearch" placeholder="Search jobs, e.g. 'WordPress'">
+      <select id="jobCategory">
+        <option value="all">All Categories</option>
+        <option value="web-dev">Web Development</option>
+        <option value="design">Graphic Design</option>
+        <option value="mobile">Mobile Development</option>
+        <option value="writing">Writing &amp; Translation</option>
+        <option value="marketing">Digital Marketing</option>
+      </select>
+      <select id="jobBudget">
+        <option value="all">Any Budget</option>
+        <option value="low">Under $500</option>
+        <option value="mid">$500 – $1,500</option>
+        <option value="high">$1,500+</option>
+      </select>
+      <select id="jobLevel">
+        <option value="all">Any Experience</option>
+        <option value="entry">Entry Level</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="expert">Expert</option>
+      </select>
+      <select id="jobType">
+        <option value="all">Any Job Type</option>
+        <option value="fixed">Fixed Price</option>
+        <option value="hourly">Hourly</option>
+      </select>
+      <button id="jobSearchBtn" class="btn btn-primary">Search</button>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <div id="jobsEmpty" class="text-center text-muted" style="display:none; padding: 40px 0;">No jobs match your filters. Try adjusting your search.</div>
+    <div class="grid-3" id="jobsList">
+
+      <div class="job-card" data-title="build a shopify storefront" data-skills="shopify liquid ecommerce" data-category="web-dev" data-budget-tier="mid" data-level="intermediate" data-type="fixed">
+        <div class="job-top"><h4>Build a Shopify Storefront</h4><span class="badge badge-success">Fixed price</span></div>
+        <p class="desc">Looking for an experienced developer to design and launch a Shopify store for a new skincare brand.</p>
+        <div class="skills"><span class="badge badge-outline">Shopify</span><span class="badge badge-outline">Liquid</span></div>
+        <div class="job-meta"><span class="budget">$800 – $1,200</span><span>12 proposals · 2 days ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="logo and brand identity" data-skills="illustrator branding logo" data-category="design" data-budget-tier="low" data-level="intermediate" data-type="fixed">
+        <div class="job-top"><h4>Logo &amp; Brand Identity</h4><span class="badge badge-success">Fixed price</span></div>
+        <p class="desc">Need a modern logo and full brand guideline for a boutique coffee roastery launching this fall.</p>
+        <div class="skills"><span class="badge badge-outline">Illustrator</span><span class="badge badge-outline">Branding</span></div>
+        <div class="job-meta"><span class="budget">$350 – $600</span><span>21 proposals · 5 hours ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="blog content for saas startup" data-skills="seo writing content b2b" data-category="writing" data-budget-tier="low" data-level="entry" data-type="hourly">
+        <div class="job-top"><h4>Blog Content for SaaS Startup</h4><span class="badge badge-info">Hourly</span></div>
+        <p class="desc">Ongoing need for 4 SEO-optimized blog articles per month covering B2B software topics.</p>
+        <div class="skills"><span class="badge badge-outline">SEO Writing</span><span class="badge badge-outline">B2B</span></div>
+        <div class="job-meta"><span class="budget">$25 – $40/hr</span><span>8 proposals · 1 day ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="react native fitness app" data-skills="react native mobile firebase" data-category="mobile" data-budget-tier="high" data-level="expert" data-type="fixed">
+        <div class="job-top"><h4>React Native Fitness App</h4><span class="badge badge-success">Fixed price</span></div>
+        <p class="desc">Build a cross-platform fitness tracking app with workout plans, social feed, and Firebase backend.</p>
+        <div class="skills"><span class="badge badge-outline">React Native</span><span class="badge badge-outline">Firebase</span></div>
+        <div class="job-meta"><span class="budget">$3,000 – $5,000</span><span>17 proposals · 3 days ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="social media ad campaign" data-skills="facebook ads meta marketing" data-category="marketing" data-budget-tier="mid" data-level="intermediate" data-type="hourly">
+        <div class="job-top"><h4>Social Media Ad Campaign</h4><span class="badge badge-info">Hourly</span></div>
+        <p class="desc">Manage and optimize paid Meta and Instagram ad campaigns for a DTC apparel launch.</p>
+        <div class="skills"><span class="badge badge-outline">Meta Ads</span><span class="badge badge-outline">Analytics</span></div>
+        <div class="job-meta"><span class="budget">$20 – $35/hr</span><span>14 proposals · 6 hours ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="wordpress portfolio site" data-skills="wordpress elementor php" data-category="web-dev" data-budget-tier="low" data-level="entry" data-type="fixed">
+        <div class="job-top"><h4>WordPress Portfolio Site</h4><span class="badge badge-success">Fixed price</span></div>
+        <p class="desc">Custom WordPress build for a photographer's portfolio with gallery and booking form.</p>
+        <div class="skills"><span class="badge badge-outline">WordPress</span><span class="badge badge-outline">Elementor</span></div>
+        <div class="job-meta"><span class="budget">$300 – $450</span><span>19 proposals · 4 days ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="explainer video animation" data-skills="after effects motion graphics" data-category="design" data-budget-tier="mid" data-level="expert" data-type="fixed">
+        <div class="job-top"><h4>Explainer Video Animation</h4><span class="badge badge-success">Fixed price</span></div>
+        <p class="desc">2-minute animated explainer video for a fintech product launch, script provided.</p>
+        <div class="skills"><span class="badge badge-outline">After Effects</span><span class="badge badge-outline">Motion Graphics</span></div>
+        <div class="job-meta"><span class="budget">$900 – $1,400</span><span>9 proposals · 2 days ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="data dashboard python" data-skills="python pandas dashboards" data-category="web-dev" data-budget-tier="high" data-level="expert" data-type="hourly">
+        <div class="job-top"><h4>Data Dashboard in Python</h4><span class="badge badge-info">Hourly</span></div>
+        <p class="desc">Build an internal analytics dashboard using Python, Pandas, and Plotly for sales reporting.</p>
+        <div class="skills"><span class="badge badge-outline">Python</span><span class="badge badge-outline">Plotly</span></div>
+        <div class="job-meta"><span class="budget">$40 – $60/hr</span><span>11 proposals · 1 day ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+      <div class="job-card" data-title="spanish translation legal docs" data-skills="translation spanish legal" data-category="writing" data-budget-tier="low" data-level="intermediate" data-type="fixed">
+        <div class="job-top"><h4>Spanish Translation — Legal Docs</h4><span class="badge badge-success">Fixed price</span></div>
+        <p class="desc">Translate a set of contracts and NDAs from English to Spanish with certified accuracy.</p>
+        <div class="skills"><span class="badge badge-outline">Translation</span><span class="badge badge-outline">Legal</span></div>
+        <div class="job-meta"><span class="budget">$250 – $400</span><span>6 proposals · 8 hours ago</span></div>
+        <a href="job-details.html" class="btn btn-primary btn-block mt-2">View Job</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+        <p>SkillHub connects clients with skilled freelancers around the world, making it simple to hire and get hired.</p>
+        <div class="social-row"><a href="#">f</a><a href="#">x</a><a href="#">in</a><a href="#">ln</a></div>
+      </div>
+      <div><h5>Quick Links</h5><ul><li><a href="index.html">Home</a></li><li><a href="jobs.html">Find Jobs</a></li><li><a href="freelancers.html">Find Freelancers</a></li><li><a href="about.html">About</a></li></ul></div>
+      <div><h5>Categories</h5><ul><li><a href="jobs.html">Web Development</a></li><li><a href="jobs.html">Graphic Design</a></li><li><a href="jobs.html">Digital Marketing</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li>support@skillhub.com</li><li>+1 (555) 019-2043</li><li>228 Market Street, San Francisco, CA</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 SkillHub. All rights reserved.</span><span>Privacy Policy · Terms of Service</span></div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

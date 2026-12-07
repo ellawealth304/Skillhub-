@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="auth-wrap">
+  <div class="auth-card" style="max-width: 480px;">
+    <div class="top-strip"></div>
+    <h2>Create your account</h2>
+    <p>Join SkillHub as a freelancer or a client in a minute.</p>
+
+    <form data-validate data-success="Account created — welcome to SkillHub!" data-redirect="dashboard.html">
+      <div class="field">
+        <label>I want to join as</label>
+        <div class="account-type">
+          <label><input type="radio" name="accountType" value="freelancer" checked><span>🧑‍💻 Freelancer</span></label>
+          <label><input type="radio" name="accountType" value="client"><span>🏢 Client</span></label>
+        </div>
+      </div>
+
+      <div class="form-grid-2">
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="simonkelvin">
+          <span class="error-text">Full name is required</span>
+        </div>
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required placeholder="simonkelvin">
+          <span class="error-text">Username is required</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="signupEmail">Email address</label>
+        <input type="email" id="signupEmail" name="email" required placeholder="you@example.com">
+        <span class="error-text">Enter a valid email address</span>
+      </div>
+
+      <div class="form-grid-2">
+        <div class="field field-pass">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required placeholder="Create a password">
+          <button type="button" data-toggle-pass="password">Show</button>
+          <span class="error-text">Password is required</span>
+        </div>
+        <div class="field field-pass">
+          <label for="confirmPassword">Confirm password</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Re-enter password">
+          <button type="button" data-toggle-pass="confirmPassword">Show</button>
+          <span class="error-text">Passwords do not match</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="checkbox-row"><input type="checkbox" name="terms" required> I agree to the Terms and Conditions and Privacy Policy</label>
+        <span class="error-text">You must accept the terms to continue</span>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+    </form>
+
+    <p class="foot-note">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Projects — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="messages.html" class="btn btn-ghost">Messages</a>
+      <a href="settings.html" class="btn btn-primary">Account</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="profile-mini">
+      <div class="avatar avatar-sm">AM</div>
+      <div><h5>Amara Miles</h5><span>Full-Stack Developer</span></div>
+    </div>
+    <nav>
+      <a href="dashboard.html">📊 Dashboard</a>
+      <a href="my-projects.html" class="active">📁 My Projects</a>
+      <a href="jobs.html">🧭 Find Jobs</a>
+      <a href="messages.html">💬 Messages</a>
+      <a href="payments.html">💳 Payments</a>
+      <a href="settings.html">⚙️ Settings</a>
+      <div class="divider-line"></div>
+      <a href="index.html">🚪 Log Out</a>
+    </nav>
+  </aside>
+
+  <main class="main-panel">
+    <div class="panel-header">
+      <div><h1>My Projects</h1><p>Track progress across every project you're working on.</p></div>
+    </div>
+
+    <div class="tabs" data-panels="projectPanels">
+      <button class="tab-btn active" data-tab="tab-all">All Projects</button>
+      <button class="tab-btn" data-tab="tab-active">Active</button>
+      <button class="tab-btn" data-tab="tab-completed">Completed</button>
+      <button class="tab-btn" data-tab="tab-pending">Pending</button>
+      <button class="tab-btn" data-tab="tab-cancelled">Cancelled</button>
+    </div>
+
+    <div id="projectPanels">
+      <div class="tab-panel active" id="tab-all">
+        <div class="project-row">
+          <div class="top-line"><h5>E-commerce Redesign</h5><span class="badge badge-info">Active</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Sarah Chen · Budget: $1,800</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:65%;"></div></div>
+          <div class="bottom-line"><span>Deadline: Sep 12, 2026</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+        <div class="project-row">
+          <div class="top-line"><h5>Landing Page Build</h5><span class="badge badge-success">Completed</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Theo Banks · Budget: $600</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:100%;"></div></div>
+          <div class="bottom-line"><span>Delivered: Aug 10, 2026</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+        <div class="project-row">
+          <div class="top-line"><h5>API Integration</h5><span class="badge badge-info">Active</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Priya Nandan · Budget: $1,100</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:35%;"></div></div>
+          <div class="bottom-line"><span>Deadline: Sep 3, 2026</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+        <div class="project-row">
+          <div class="top-line"><h5>Shopify Storefront</h5><span class="badge badge-danger">Pending</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Maren Cole · Budget: $1,000</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:0%;"></div></div>
+          <div class="bottom-line"><span>Awaiting client approval</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+        <div class="project-row">
+          <div class="top-line"><h5>Legacy Site Migration</h5><span class="badge badge-outline">Cancelled</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Nick Fenwick · Budget: $900</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:20%;"></div></div>
+          <div class="bottom-line"><span>Cancelled by client</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-active">
+        <div class="project-row">
+          <div class="top-line"><h5>E-commerce Redesign</h5><span class="badge badge-info">Active</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Sarah Chen · Budget: $1,800</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:65%;"></div></div>
+          <div class="bottom-line"><span>Deadline: Sep 12, 2026</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+        <div class="project-row">
+          <div class="top-line"><h5>API Integration</h5><span class="badge badge-info">Active</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Priya Nandan · Budget: $1,100</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:35%;"></div></div>
+          <div class="bottom-line"><span>Deadline: Sep 3, 2026</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-completed">
+        <div class="project-row">
+          <div class="top-line"><h5>Landing Page Build</h5><span class="badge badge-success">Completed</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Theo Banks · Budget: $600</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:100%;"></div></div>
+          <div class="bottom-line"><span>Delivered: Aug 10, 2026</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-pending">
+        <div class="project-row">
+          <div class="top-line"><h5>Shopify Storefront</h5><span class="badge badge-danger">Pending</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Maren Cole · Budget: $1,000</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:0%;"></div></div>
+          <div class="bottom-line"><span>Awaiting client approval</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-cancelled">
+        <div class="project-row">
+          <div class="top-line"><h5>Legacy Site Migration</h5><span class="badge badge-outline">Cancelled</span></div>
+          <span class="text-muted" style="font-size:0.85rem;">Client: Nick Fenwick · Budget: $900</span>
+          <div class="progress-bar"><div class="progress-fill" style="width:20%;"></div></div>
+          <div class="bottom-line"><span>Cancelled by client</span><a href="job-details.html" class="btn btn-sm btn-outline">View Project</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

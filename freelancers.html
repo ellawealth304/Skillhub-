@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Freelancers — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html" class="active">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section style="padding-bottom:0;">
+  <div class="container">
+    <div class="section-heading" style="margin-bottom:26px;">
+      <span class="eyebrow">Talent</span>
+      <h2>Find Skilled Freelancers</h2>
+      <p>Browse vetted professionals ready to help with your project.</p>
+    </div>
+
+    <div class="filters-bar">
+      <input type="text" id="freelancerSearch" placeholder="Search by name or skill">
+      <select id="freelancerCategory">
+        <option value="all">All Categories</option>
+        <option value="web-dev">Web Development</option>
+        <option value="design">Design</option>
+        <option value="writing">Writing</option>
+        <option value="marketing">Marketing</option>
+        <option value="data">Data Science</option>
+      </select>
+      <select id="freelancerSkill">
+        <option value="all">Any Skill</option>
+        <option value="react">React</option>
+        <option value="figma">Figma</option>
+        <option value="seo">SEO</option>
+        <option value="python">Python</option>
+      </select>
+      <select id="freelancerRating">
+        <option value="0">Any Rating</option>
+        <option value="4.5">4.5 &amp; up</option>
+        <option value="4.8">4.8 &amp; up</option>
+      </select>
+      <select id="freelancerRate">
+        <option value="all">Any Rate</option>
+        <option value="low">Under $30/hr</option>
+        <option value="mid">$30 – $60/hr</option>
+        <option value="high">$60+/hr</option>
+      </select>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <div id="freelancersEmpty" class="text-center text-muted" style="display:none; padding:40px 0;">No freelancers match your filters. Try adjusting your search.</div>
+    <div class="grid-3" id="freelancersList">
+
+      <div class="freelancer-card" data-name="amara miles" data-category="web-dev" data-skills="react node.js mongodb" data-rating="4.9" data-rate-tier="mid">
+        <div class="top"><div class="avatar">AM</div><div><h4>Amara Miles</h4><span class="role">Full-Stack Developer</span></div></div>
+        <div class="rating">★ 4.9 <span class="text-muted">(128 reviews)</span></div>
+        <div class="skills"><span class="badge">React</span><span class="badge">Node.js</span><span class="badge">MongoDB</span></div>
+        <div class="meta-row"><span class="rate">$45/hr</span><span class="text-muted">312 projects</span></div>
+        <div class="flex-gap mt-2"><a href="freelancer-profile.html" class="btn btn-outline btn-block">View Profile</a><a href="freelancer-profile.html" class="btn btn-primary btn-block">Hire</a></div>
+      </div>
+
+      <div class="freelancer-card" data-name="daniel kwan" data-category="design" data-skills="figma branding prototyping" data-rating="5.0" data-rate-tier="mid">
+        <div class="top"><div class="avatar">DK</div><div><h4>Daniel Kwan</h4><span class="role">UI/UX Designer</span></div></div>
+        <div class="rating">★ 5.0 <span class="text-muted">(94 reviews)</span></div>
+        <div class="skills"><span class="badge">Figma</span><span class="badge">Branding</span><span class="badge">Prototyping</span></div>
+        <div class="meta-row"><span class="rate">$38/hr</span><span class="text-muted">201 projects</span></div>
+        <div class="flex-gap mt-2"><a href="freelancer-profile.html" class="btn btn-outline btn-block">View Profile</a><a href="freelancer-profile.html" class="btn btn-primary btn-block">Hire</a></div>
+      </div>
+
+      <div class="freelancer-card" data-name="sofia reyes" data-category="writing" data-skills="seo copywriting editing" data-rating="4.8" data-rate-tier="low">
+        <div class="top"><div class="avatar">SR</div><div><h4>Sofia Reyes</h4><span class="role">Content Strategist</span></div></div>
+        <div class="rating">★ 4.8 <span class="text-muted">(156 reviews)</span></div>
+        <div class="skills"><span class="badge">SEO</span><span class="badge">Copywriting</span><span class="badge">Editing</span></div>
+        <div class="meta-row"><span class="rate">$30/hr</span><span class="text-muted">278 projects</span></div>
+        <div class="flex-gap mt-2"><a href="freelancer-profile.html" class="btn btn-outline btn-block">View Profile</a><a href="freelancer-profile.html" class="btn btn-primary btn-block">Hire</a></div>
+      </div>
+
+      <div class="freelancer-card" data-name="omar farouk" data-category="data" data-skills="python pandas machine learning" data-rating="4.9" data-rate-tier="high">
+        <div class="top"><div class="avatar">OF</div><div><h4>Omar Farouk</h4><span class="role">Data Scientist</span></div></div>
+        <div class="rating">★ 4.9 <span class="text-muted">(72 reviews)</span></div>
+        <div class="skills"><span class="badge">Python</span><span class="badge">Pandas</span><span class="badge">ML</span></div>
+        <div class="meta-row"><span class="rate">$65/hr</span><span class="text-muted">98 projects</span></div>
+        <div class="flex-gap mt-2"><a href="freelancer-profile.html" class="btn btn-outline btn-block">View Profile</a><a href="freelancer-profile.html" class="btn btn-primary btn-block">Hire</a></div>
+      </div>
+
+      <div class="freelancer-card" data-name="lena hartmann" data-category="marketing" data-skills="meta ads analytics email" data-rating="4.7" data-rate-tier="mid">
+        <div class="top"><div class="avatar">LH</div><div><h4>Lena Hartmann</h4><span class="role">Digital Marketing Specialist</span></div></div>
+        <div class="rating">★ 4.7 <span class="text-muted">(110 reviews)</span></div>
+        <div class="skills"><span class="badge">Meta Ads</span><span class="badge">Analytics</span><span class="badge">Email</span></div>
+        <div class="meta-row"><span class="rate">$42/hr</span><span class="text-muted">184 projects</span></div>
+        <div class="flex-gap mt-2"><a href="freelancer-profile.html" class="btn btn-outline btn-block">View Profile</a><a href="freelancer-profile.html" class="btn btn-primary btn-block">Hire</a></div>
+      </div>
+
+      <div class="freelancer-card" data-name="jonas weber" data-category="web-dev" data-skills="react typescript graphql" data-rating="4.95" data-rate-tier="high">
+        <div class="top"><div class="avatar">JW</div><div><h4>Jonas Weber</h4><span class="role">Senior Frontend Engineer</span></div></div>
+        <div class="rating">★ 4.95 <span class="text-muted">(203 reviews)</span></div>
+        <div class="skills"><span class="badge">React</span><span class="badge">TypeScript</span><span class="badge">GraphQL</span></div>
+        <div class="meta-row"><span class="rate">$70/hr</span><span class="text-muted">156 projects</span></div>
+        <div class="flex-gap mt-2"><a href="freelancer-profile.html" class="btn btn-outline btn-block">View Profile</a><a href="freelancer-profile.html" class="btn btn-primary btn-block">Hire</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom"><span>© 2026 SkillHub. All rights reserved.</span><span>Privacy Policy · Terms of Service</span></div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

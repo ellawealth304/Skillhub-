@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="messages.html" class="btn btn-ghost">Messages</a>
+      <a href="settings.html" class="btn btn-primary">Account</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="profile-mini">
+      <div class="avatar avatar-sm">AM</div>
+      <div><h5>Amara Miles</h5><span>Full-Stack Developer</span></div>
+    </div>
+    <nav>
+      <a href="dashboard.html" class="active">📊 Dashboard</a>
+      <a href="my-projects.html">📁 My Projects</a>
+      <a href="jobs.html">🧭 Find Jobs</a>
+      <a href="messages.html">💬 Messages</a>
+      <a href="payments.html">💳 Payments</a>
+      <a href="settings.html">⚙️ Settings</a>
+      <div class="divider-line"></div>
+      <a href="index.html">🚪 Log Out</a>
+    </nav>
+  </aside>
+
+  <main class="main-panel">
+    <div class="panel-header">
+      <div>
+        <h1>Welcome back,👋</h1>
+        <p>Here's what's happening with your account today.</p>
+      </div>
+      <a href="post-job.html" class="btn btn-primary">+ Post a Job</a>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card"><span class="label">TOTAL EARNINGS</span><div class="value">₦0</div><span class="delta">↑0% this month</span></div>
+      <div class="stat-card"><span class="label">ACTIVE PROJECTS</span><div class="value">0</div><span class="delta">None</span></div>
+      <div class="stat-card"><span class="label">COMPLETED PROJECTS</span><div class="value">0</div><span class="delta">None</span></div>
+      <div class="stat-card"><span class="label">PENDING PROPOSALS</span><div class="value">0</div><span class="delta down">None</span></div>
+    </div>
+
+    <div class="panel-grid">
+      <div class="card">
+        <h3>Recent Projects</h3>
+        <div class="list-row">
+          <div class="info"><div class="avatar avatar-sm">SC</div><div><h5>E-commerce Redesign</h5><span>Client: Sarah Chen</span></div></div>
+          <span class="badge badge-info">In Progress</span>
+        </div>
+        <div class="list-row">
+          <div class="info"><div class="avatar avatar-sm">TB</div><div><h5>Landing Page Build</h5><span>Client: Theo Banks</span></div></div>
+          <span class="badge badge-success">Completed</span>
+        </div>
+        <div class="list-row">
+          <div class="info"><div class="avatar avatar-sm">PN</div><div><h5>API Integration</h5><span>Client: Priya Nandan</span></div></div>
+          <span class="badge badge-info">In Progress</span>
+        </div>
+        <div class="list-row">
+          <div class="info"><div class="avatar avatar-sm">MC</div><div><h5>Shopify Storefront</h5><span>Client: Maren Cole</span></div></div>
+          <span class="badge badge-danger">Pending Review</span>
+        </div>
+        <a href="my-projects.html" class="btn btn-outline btn-block mt-2">View All Projects</a>
+      </div>
+
+      <div class="card">
+        <h3>Recent Messages</h3>
+        <div class="list-row">
+          <div class="info"><div class="avatar avatar-sm">SC</div><div><h5>Sarah Chen</h5><span>Can we push the deadline...</span></div></div>
+          <span class="unread-dot"></span>
+        </div>
+        <div class="list-row">
+          <div class="info"><div class="avatar avatar-sm">TB</div><div><h5>Theo Banks</h5><span>Loved the final draft!</span></div></div>
+        </div>
+        <div class="list-row">
+          <div class="info"><div class="avatar avatar-sm">PN</div><div><h5>Priya Nandan</h5><span>Sending the API docs now</span></div></div>
+        </div>
+        <a href="messages.html" class="btn btn-outline btn-block mt-2">Open Messages</a>
+
+        <h3 class="mt-3">Notifications</h3>
+        <div class="list-row"><div class="info"><span>🔔</span><div><h5>New proposal invite</h5><span>2 hours ago</span></div></div></div>
+        <div class="list-row"><div class="info"><span>💰</span><div><h5>Payment released — $640</h5><span>Yesterday</span></div></div></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

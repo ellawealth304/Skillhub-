@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Messages — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="btn btn-ghost">Dashboard</a>
+      <a href="settings.html" class="btn btn-primary">Account</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="messages-shell">
+  <aside class="conv-list">
+    <div class="conv-search"><input type="text" placeholder="Search conversations"></div>
+
+    <div class="conv-item active" data-name="Sarah Chen" data-role="Client · E-commerce Redesign" data-initials="SC">
+      <div class="avatar avatar-sm">SC</div>
+      <div class="txt"><h5>Sarah Chen</h5><p>Can we push the deadline by two days?</p></div>
+      <div class="meta"><span>10:24 AM</span></div>
+    </div>
+
+    <div class="conv-item" data-name="Theo Banks" data-role="Client · Brand Identity" data-initials="TB">
+      <div class="avatar avatar-sm">TB</div>
+      <div class="txt"><h5>Theo Banks</h5><p>Loved the final draft, thank you!</p></div>
+      <div class="meta"><span>Yesterday</span><span class="unread-dot"></span></div>
+    </div>
+
+    <div class="conv-item" data-name="Priya Nandan" data-role="Client · API Integration" data-initials="PN">
+      <div class="avatar avatar-sm">PN</div>
+      <div class="txt"><h5>Priya Nandan</h5><p>Sending the API docs now.</p></div>
+      <div class="meta"><span>Yesterday</span></div>
+    </div>
+
+    <div class="conv-item" data-name="Maren Cole" data-role="Client · Shopify Storefront" data-initials="MC">
+      <div class="avatar avatar-sm">MC</div>
+      <div class="txt"><h5>Maren Cole</h5><p>Looking forward to seeing the proposal.</p></div>
+      <div class="meta"><span>Mon</span><span class="unread-dot"></span></div>
+    </div>
+
+    <div class="conv-item" data-name="Daniel Kwan" data-role="Freelancer · Collaboration" data-initials="DK">
+      <div class="avatar avatar-sm">DK</div>
+      <div class="txt"><h5>Daniel Kwan</h5><p>Sure, I can join the call at 3.</p></div>
+      <div class="meta"><span>Mon</span></div>
+    </div>
+  </aside>
+
+  <div class="chat-area">
+    <div class="chat-header">
+      <div class="avatar avatar-sm" id="chatContactAvatar">SC</div>
+      <div>
+        <h5 id="chatContactName">Sarah Chen</h5>
+        <span class="text-muted" id="chatContactRole" style="font-size:0.8rem;">Client · E-commerce Redesign</span>
+      </div>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="bubble in">Hi Amara! Just checking in on progress for the checkout page.</div>
+      <div class="bubble out">Hi Sarah — it's going well, I'll have a preview link ready by tomorrow.</div>
+      <div class="bubble in">Perfect. Also, would it be possible to push the final deadline by two days?</div>
+      <div class="bubble out">That should be fine, I'll update the milestone dates on my end.</div>
+    </div>
+    <div class="chat-input">
+      <button class="icon-btn" aria-label="Attach file">📎</button>
+      <input type="text" id="chatMessageInput" placeholder="Type a message...">
+      <button id="sendMessageBtn" class="btn btn-primary">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

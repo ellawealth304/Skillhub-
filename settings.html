@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="messages.html" class="btn btn-ghost">Messages</a>
+      <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="profile-mini">
+      <div class="avatar avatar-sm">AM</div>
+      <div><h5>Amara Miles</h5><span>Full-Stack Developer</span></div>
+    </div>
+    <nav>
+      <a href="dashboard.html">📊 Dashboard</a>
+      <a href="my-projects.html">📁 My Projects</a>
+      <a href="jobs.html">🧭 Find Jobs</a>
+      <a href="messages.html">💬 Messages</a>
+      <a href="payments.html">💳 Payments</a>
+      <a href="settings.html" class="active">⚙️ Settings</a>
+      <div class="divider-line"></div>
+      <a href="index.html">🚪 Log Out</a>
+    </nav>
+  </aside>
+
+  <main class="main-panel">
+    <div class="panel-header"><div><h1>Settings</h1><p>Manage your profile, account, and preferences.</p></div></div>
+
+    <div class="settings-grid">
+      <nav class="settings-nav">
+        <a href="#" class="active" data-settings-target="sec-profile">Profile</a>
+        <a href="#" data-settings-target="sec-account">Account</a>
+        <a href="#" data-settings-target="sec-password">Password</a>
+        <a href="#" data-settings-target="sec-notifications">Notifications</a>
+        <a href="#" data-settings-target="sec-privacy">Privacy</a>
+        <a href="#" data-settings-target="sec-payment">Payment Settings</a>
+      </nav>
+
+      <div>
+        <form class="settings-section active card" id="sec-profile" data-validate data-success="Profile updated">
+          <h3>Profile</h3>
+          <div class="form-grid-2">
+            <div class="field"><label>Full name</label><input type="text" required value="Amara Miles"></div>
+            <div class="field"><label>Professional title</label><input type="text" required value="Full-Stack Developer"></div>
+          </div>
+          <div class="field"><label>Bio</label><textarea rows="4">Full-stack developer with 7 years of experience building web apps for startups.</textarea></div>
+          <div class="form-grid-2">
+            <div class="field"><label>Location</label><input type="text" value="San Francisco, CA"></div>
+            <div class="field"><label>Hourly rate (USD)</label><input type="text" value="45"></div>
+          </div>
+          <button type="submit" class="btn btn-primary">Save Changes</button>
+        </form>
+
+        <form class="settings-section card" id="sec-account" data-validate data-success="Account details updated">
+          <h3>Account</h3>
+          <div class="field"><label>Email address</label><input type="email" required value="amara.miles@email.com"></div>
+          <div class="field"><label>Username</label><input type="text" required value="amaramiles"></div>
+          <div class="field"><label>Account type</label>
+            <select><option>Freelancer</option><option>Client</option></select>
+          </div>
+          <button type="submit" class="btn btn-primary">Save Changes</button>
+        </form>
+
+        <form class="settings-section card" id="sec-password" data-validate data-success="Password updated">
+          <h3>Password</h3>
+          <div class="field field-pass"><label for="curPass">Current password</label><input type="password" id="curPass" required><button type="button" data-toggle-pass="curPass">Show</button></div>
+          <div class="field field-pass"><label for="password">New password</label><input type="password" id="password" required><button type="button" data-toggle-pass="password">Show</button></div>
+          <div class="field field-pass"><label for="confirmPassword">Confirm new password</label><input type="password" id="confirmPassword" required><button type="button" data-toggle-pass="confirmPassword">Show</button><span class="error-text">Passwords do not match</span></div>
+          <button type="submit" class="btn btn-primary">Update Password</button>
+        </form>
+
+        <div class="settings-section card" id="sec-notifications">
+          <h3>Notifications</h3>
+          <div class="toggle-row"><span>New job matches</span><label class="switch"><input type="checkbox" checked><span class="slider-toggle"></span></label></div>
+          <div class="toggle-row"><span>Messages</span><label class="switch"><input type="checkbox" checked><span class="slider-toggle"></span></label></div>
+          <div class="toggle-row"><span>Proposal updates</span><label class="switch"><input type="checkbox" checked><span class="slider-toggle"></span></label></div>
+          <div class="toggle-row"><span>Marketing emails</span><label class="switch"><input type="checkbox"><span class="slider-toggle"></span></label></div>
+          <button type="button" class="btn btn-primary mt-2" onclick="showToast('Notification preferences saved')">Save Changes</button>
+        </div>
+
+        <div class="settings-section card" id="sec-privacy">
+          <h3>Privacy</h3>
+          <div class="toggle-row"><span>Show profile in search results</span><label class="switch"><input type="checkbox" checked><span class="slider-toggle"></span></label></div>
+          <div class="toggle-row"><span>Show hourly rate publicly</span><label class="switch"><input type="checkbox" checked><span class="slider-toggle"></span></label></div>
+          <div class="toggle-row"><span>Allow direct messages from new clients</span><label class="switch"><input type="checkbox" checked><span class="slider-toggle"></span></label></div>
+          <button type="button" class="btn btn-primary mt-2" onclick="showToast('Privacy settings saved')">Save Changes</button>
+        </div>
+
+        <form class="settings-section card" id="sec-payment" data-validate data-success="Payment settings updated">
+          <h3>Payment Settings</h3>
+          <div class="field"><label>Default payout method</label>
+            <select><option>Chase Bank •••• 4821</option><option>PayPal</option></select>
+          </div>
+          <div class="field"><label>Preferred currency</label>
+            <select><option>USD ($)</option><option>EUR (€)</option><option>GBP (£)</option></select>
+          </div>
+          <button type="submit" class="btn btn-primary">Save Changes</button>
+        </form>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

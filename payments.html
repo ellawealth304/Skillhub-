@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payments — SkillHub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="dot"></span>SkillHub</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Find Jobs</a>
+      <a href="freelancers.html">Find Freelancers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="messages.html" class="btn btn-ghost">Messages</a>
+      <a href="settings.html" class="btn btn-primary">Account</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="profile-mini">
+      <div class="avatar avatar-sm">AM</div>
+      <div><h5>Amara Miles</h5><span>Full-Stack Developer</span></div>
+    </div>
+    <nav>
+      <a href="dashboard.html">📊 Dashboard</a>
+      <a href="my-projects.html">📁 My Projects</a>
+      <a href="jobs.html">🧭 Find Jobs</a>
+      <a href="messages.html">💬 Messages</a>
+      <a href="payments.html" class="active">💳 Payments</a>
+      <a href="settings.html">⚙️ Settings</a>
+      <div class="divider-line"></div>
+      <a href="index.html">🚪 Log Out</a>
+    </nav>
+  </aside>
+
+  <main class="main-panel">
+    <div class="panel-header">
+      <div><h1>Payments</h1><p>Track your earnings, balance, and transaction history.</p></div>
+      <button id="withdrawBtn" class="btn btn-primary">Withdraw Funds</button>
+    </div>
+
+    <div class="grid-3 mb-3">
+      <div class="balance-card">
+        <span class="eyebrow" style="color:rgba(34,34,34,0.6);">AVAILABLE BALANCE</span>
+        <div class="amount">$2,340.00</div>
+        <span style="font-size:0.85rem; color:rgba(34,34,34,0.7);">Ready to withdraw anytime</span>
+      </div>
+      <div class="stat-card"><span class="label">TOTAL EARNINGS</span><div class="value">$18,420</div><span class="delta">Lifetime</span></div>
+      <div class="stat-card"><span class="label">PENDING PAYMENTS</span><div class="value">$640</div><span class="delta down">Clears in 3 days</span></div>
+    </div>
+
+    <div class="card mb-3">
+      <h3>Payment Method</h3>
+      <div class="list-row">
+        <div class="info"><span>🏦</span><div><h5>Chase Bank •••• 4821</h5><span>Default payout method</span></div></div>
+        <span class="badge badge-success">Verified</span>
+      </div>
+      <div class="list-row">
+        <div class="info"><span>💳</span><div><h5>PayPal — amara.miles@email.com</h5><span>Backup method</span></div></div>
+        <span class="badge badge-outline">Inactive</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Transaction History</h3>
+      <table>
+        <thead><tr><th>Date</th><th>Description</th><th>Client</th><th>Amount</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Aug 20, 2026</td><td>Landing Page Build — milestone 2</td><td>Theo Banks</td><td>$600.00</td><td><span class="badge badge-success">Paid</span></td></tr>
+          <tr><td>Aug 14, 2026</td><td>API Integration — milestone 1</td><td>Priya Nandan</td><td>$450.00</td><td><span class="badge badge-success">Paid</span></td></tr>
+          <tr><td>Aug 9, 2026</td><td>Withdrawal to Chase Bank</td><td>—</td><td>-$1,200.00</td><td><span class="badge badge-info">Processed</span></td></tr>
+          <tr><td>Aug 3, 2026</td><td>E-commerce Redesign — deposit</td><td>Sarah Chen</td><td>$900.00</td><td><span class="badge badge-success">Paid</span></td></tr>
+          <tr><td>Jul 28, 2026</td><td>Shopify Storefront — proposal accepted</td><td>Maren Cole</td><td>$640.00</td><td><span class="badge badge-danger">Pending</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
